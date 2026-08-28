@@ -114,7 +114,7 @@ class TableViewController: UITableViewController {
                 dvc.sentData6 = item["Longitude"]
                 dvc.sentData7 = item["Test1"]
                 dvc.sentData8 = item["Test2"]
-
+                dvc.sentData9 = item["Test3"]
             }
         }
         
